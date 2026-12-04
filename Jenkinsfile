@@ -15,7 +15,7 @@ pipeline {
 
         stage('Run Selenium Tests') {
             steps {
-                bat 'mvn test -Dsurefire.suiteXmlFiles=testng.xml'
+                bat 'mvn test'
             }
         }
     }
